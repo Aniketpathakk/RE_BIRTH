@@ -15,6 +15,7 @@ RescueNet is an academic major project prototype for reporting road accidents, c
 
 |         Name     |     ERP     |                 Responsibility                 |
 |------------------|-------------|------------------------------------------------|
+| Yogita Patil     | 6606732     | Frontend, Backend and API Developer            |
 | Aryan Soni       | 6606785     | Backend and API Developer                      |
 | Aditi Singh      | 6605926     | DSA and Emergency Resource Allocation Developer|
 | Himesh Rathore   | 6606781     | Database, Testing and Documentation Lead       |
